@@ -17,7 +17,8 @@ SDET with about **six years** of testing experience across web, API and mobile a
 - 🤖 **AI-assisted testing:** GitHub Copilot, Claude, Playwright MCP and Agents
 - 🚀 **CI/CD:** Azure DevOps, GitHub, Jenkins
 
-🛠️ Tech stack
+## 🛠️ Tech stack
+
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
